@@ -96,7 +96,7 @@ const MONITORIA_LINKS: Record<string, string> = {
   '364': 'https://sonax.bitrix24.com.br/~igJcN',
   '318': 'https://sonax.bitrix24.com.br/~4WR2r',
   '370': 'https://sonax.bitrix24.com.br/~ZeCBF',
-  '371': 'https://sonax.bitrix24.com.br/~DtYeT',
+  '371': 'https://bitrix24public.com/sonax.bitrix24.com.br/folder/BI7jJyZlOleOOJoOnkEK',
   '372': 'https://sonax.bitrix24.com.br/~SfGqb',
   '374': 'https://sonax.bitrix24.com.br/~o2HOs',
   '367': 'https://sonax.bitrix24.com.br/~c3sEw',
@@ -151,7 +151,7 @@ const ESCALA_LINKS: Record<string, string> = {
   '369':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=369292586&single=true',
   '371':
-    'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=82917110&single=true',
+    'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=1552516112&single=true',
   '372':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=1376758574&single=true',
   '503':
@@ -184,6 +184,8 @@ const ESCALA_LINKS: Record<string, string> = {
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=2068136846&single=true',
   '376':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=192044735&single=true',
+    '314':
+    'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=1441599835&single=true',
     '379':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=383519841&single=true'
 };
