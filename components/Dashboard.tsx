@@ -226,7 +226,7 @@ const PAUSAS_LINKS: Record<string, string> = {
   '367': 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRR3IeTTm7Lh2Xed2y0nrRp4iqtdp2tDcVWgS3nJ1vRNFNN4Y8nowZuHIDJyXWJLYD-4kCuUqkKOVxS/pubhtml?gid=610301336&single=true',
   '369': 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRR3IeTTm7Lh2Xed2y0nrRp4iqtdp2tDcVWgS3nJ1vRNFNN4Y8nowZuHIDJyXWJLYD-4kCuUqkKOVxS/pubhtml?gid=1623473522&single=true',
   '370': 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRR3IeTTm7Lh2Xed2y0nrRp4iqtdp2tDcVWgS3nJ1vRNFNN4Y8nowZuHIDJyXWJLYD-4kCuUqkKOVxS/pubhtml?gid=244987254&single=true',
-  '371': 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRR3IeTTm7Lh2Xed2y0nrRp4iqtdp2tDcVWgS3nJ1vRNFNN4Y8nowZuHIDJyXWJLYD-4kCuUqkKOVxS/pubhtml?gid=1664629942&single=true',
+  '371': 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRR3IeTTm7Lh2Xed2y0nrRp4iqtdp2tDcVWgS3nJ1vRNFNN4Y8nowZuHIDJyXWJLYD-4kCuUqkKOVxS/pubhtml?gid=963502929&single=true',
   '374': 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRR3IeTTm7Lh2Xed2y0nrRp4iqtdp2tDcVWgS3nJ1vRNFNN4Y8nowZuHIDJyXWJLYD-4kCuUqkKOVxS/pubhtml?gid=1173213530&single=true',
   '375': 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRR3IeTTm7Lh2Xed2y0nrRp4iqtdp2tDcVWgS3nJ1vRNFNN4Y8nowZuHIDJyXWJLYD-4kCuUqkKOVxS/pubhtml?gid=93607250&single=true',
   '376': 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRR3IeTTm7Lh2Xed2y0nrRp4iqtdp2tDcVWgS3nJ1vRNFNN4Y8nowZuHIDJyXWJLYD-4kCuUqkKOVxS/pubhtml?gid=1695836818&single=true',
