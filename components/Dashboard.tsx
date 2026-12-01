@@ -88,7 +88,7 @@ const MONITORIA_LINKS: Record<string, string> = {
   '514': 'https://sonax.bitrix24.com.br/~ZWbWb',
   '328': 'https://sonax.bitrix24.com.br/~hXVMP',
   '302': 'https://sonax.bitrix24.com.br/~dc7Xl',
-  '325': 'https://sonax.bitrix24.com.br/~dpBqR',
+  '325': 'https://bitrix24public.com/sonax.bitrix24.com.br/folder/iFb43wskcV7Gmnmtri9l',
   '306': 'https://sonax.bitrix24.com.br/~S0blz',
   '513': 'https://sonax.bitrix24.com.br/~LHFVG',
   '327': 'https://sonax.bitrix24.com.br/~6zw2b',
@@ -113,7 +113,7 @@ const ESCALA_LINKS: Record<string, string> = {
   '302':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=704216666&single=true',
   '306':
-    'https://bitrix24public.com/sonax.bitrix24.com.br/folder/8GupC4i1NKKNBrQQMjN0',
+    'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=1539234623&single=true',
   '308':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=1370956757&single=true',
   '309':
@@ -129,7 +129,7 @@ const ESCALA_LINKS: Record<string, string> = {
   '323':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=55185584&single=true',
   '325':
-    'https://bitrix24public.com/sonax.bitrix24.com.br/folder/iFb43wskcV7Gmnmtri9l',
+    'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=1209751044&single=true',
   '326':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=1602537472&single=true',
   '327':
