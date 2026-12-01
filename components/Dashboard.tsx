@@ -82,14 +82,14 @@ const MONITORIA_LINKS: Record<string, string> = {
   '368': 'https://sonax.bitrix24.com.br/~iRjek',
   '363': 'https://sonax.bitrix24.com.br/~4s6Yf',
   '520': 'https://sonax.bitrix24.com.br/~Y38HE',
-  '322': 'https://sonax.bitrix24.com.br/~Ot0El',
+  '322': 'https://bitrix24public.com/sonax.bitrix24.com.br/folder/eGtyrk1Et1ov9TsPshNc',
   '329': 'https://sonax.bitrix24.com.br/~xvyZb',
   '315': 'https://sonax.bitrix24.com.br/~qNIno',
   '514': 'https://sonax.bitrix24.com.br/~ZWbWb',
   '328': 'https://sonax.bitrix24.com.br/~hXVMP',
   '302': 'https://sonax.bitrix24.com.br/~dc7Xl',
   '325': 'https://bitrix24public.com/sonax.bitrix24.com.br/folder/iFb43wskcV7Gmnmtri9l',
-  '306': 'https://sonax.bitrix24.com.br/~S0blz',
+  '306': 'https://bitrix24public.com/sonax.bitrix24.com.br/folder/8GupC4i1NKKNBrQQMjN0',
   '513': 'https://sonax.bitrix24.com.br/~LHFVG',
   '327': 'https://sonax.bitrix24.com.br/~6zw2b',
   '309': 'https://sonax.bitrix24.com.br/~8zRti',
@@ -125,7 +125,7 @@ const ESCALA_LINKS: Record<string, string> = {
   '318':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=1193241344&single=true',
   '322':
-    'https://bitrix24public.com/sonax.bitrix24.com.br/folder/eGtyrk1Et1ov9TsPshNc',
+    'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=375718030&single=true',
   '323':
     'https://docs.google.com/spreadsheets/d/e/2PACX-1vS7gOJzJ0fM07hgbZm0P8vZdU8o2KkMsOsqhpmXumekTclrFrdqQSTfrdxuAEDhoIbMhSDs-xDmknxK/pubhtml?gid=55185584&single=true',
   '325':
